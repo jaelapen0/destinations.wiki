@@ -2,7 +2,7 @@ Welcome to the destinations wiki!
 # Background
 Destinations is a site page site, that has a list of popular US destinations, showcasing images, description, and visual data on demographic data. A quick way to get some impressions!
 
-#Functionality and MVP
+##Functionality and MVP
 Destinations will allows users to quickly gain basic information about a curated list of cities through:
 1. Several images pulled from Flickr API / or from hosted aws location
 2. D3 visual graph showing demographic information, pulled from US Census API
@@ -13,16 +13,17 @@ Project will include
 1. An About modal briefly describing the project, but mostly containing info about the developer
 2. A production README
 
-#  View
+##  View
 Destinations is a site page site, that has a list of popular US destinations, showcasing images, description, and visual data on demographic data. A quick way to get some impressions!
 
-# Architecture and Technologies
+## Architecture and Technologies
 1. JavaScript, HTML
 2. D3 for data visualization
 3. Flickr API(OR AWS) / US Census API/
 3. Webpack to bundle js files
 
-#Implementation Timeline
+## Implementation Timeline
+
 ### Day 1
 * Get basic site up and running
 * Check API guides/ test apis
