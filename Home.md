@@ -14,6 +14,7 @@ Project will include
 2. A production README
 
 ##  View
+![](file:///Users/jae/Desktop/Screen%20Shot%202020-12-07%20at%2012.28.52%20AM.png)
 Destinations is a single page site, that has a list of popular US destinations, showcasing images, description, and visual data on demographic data. A quick way to get some impressions!
 
 ## Architecture and Technologies
